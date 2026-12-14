@@ -1,0 +1,66 @@
+# ---- OS specific ----
+.DS_Store
+Thumbs.db
+
+# ---- IntelliJ / IDEA ----
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ---- Eclipse (just in case) ----
+.project
+.classpath
+.settings/
+
+# ---- VS Code (if used) ----
+.vscode/
+
+# ---- Build outputs ----
+target/
+out/
+build/
+
+# ---- Maven wrapper (optional) ----
+.mvn/
+mvnw
+mvnw.cmd
+
+# ---- Logs ----
+*.log
+logs/
+*.out
+
+# ---- Temporary files ----
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# ---- Spring Boot specific ----
+*.pid
+
+# ---- Coverage / Reports ----
+*.exec
+*.ec
+*.coverage
+*.lcov
+jacoco.exec
+coverage/
+reports/
+
+# ---- Docker / Compose ----
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# ---- Node / Frontend (if ever added) ----
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# ---- Other untracked ----
+*.gitattributes
+.env
